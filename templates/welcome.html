@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Notes System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1522205408450-add114ad53fe?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            padding: 40px;
+            width: 300px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+            color: white;
+        }
+
+        /* Dark button styles */
+        .register-btn {
+            background-color: #222; /* dark gray */
+        }
+
+        .register-btn:hover {
+            background-color: #000; /* black */
+        }
+
+        .login-btn {
+            background-color: #333;
+        }
+
+        .login-btn:hover {
+            background-color: #111;
+        }
+
+        footer {
+            margin-top: 20px;
+            color: #ddd;
+            font-size: 13px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Management Notes System</h2>
+        <a href='{{url_for("register")}}'><button class="btn register-btn">Register</button></a>
+        <a href='{{url_for("login")}}'><button class="btn register-btn">login</button></a>
+
+        <footer>© 2025 Notes System</footer>
+    </div>
+
+</body>
+
+</html>
